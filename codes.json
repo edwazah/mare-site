@@ -1,1 +1,14 @@
-{"codes":[]}
+{
+ "codes": [
+  {
+   "id": "100-itens-para-testes-",
+   "h": "cd40e59fabc4364f852283aad590852bbc1e56c52fdc83e958617fc0f8f66491",
+   "reward": {
+    "lives": 100,
+    "hints": 100,
+    "refill": true
+   },
+   "expires": "2026-12-31"
+  }
+ ]
+}
