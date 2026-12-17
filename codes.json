@@ -1,14 +1,12 @@
 {
  "codes": [
   {
-   "id": "100-itens-para-testes-",
-   "h": "cd40e59fabc4364f852283aad590852bbc1e56c52fdc83e958617fc0f8f66491",
+   "id": "teste-de-vidas",
+   "h": "4f73fbd7240556cc1c74143624639171004dead806c8620fbddba9c40d7099b7",
    "reward": {
-    "lives": 100,
-    "hints": 100,
-    "refill": true
+    "lives": 30
    },
-   "expires": "2026-12-31"
+   "expires": "2026-12-24"
   }
  ]
 }
